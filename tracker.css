@@ -1,0 +1,44 @@
+/* Ramz — Submittal Tracker */
+.tabs{max-width:720px;margin:0 auto;padding:10px 14px 0;display:flex;gap:8px}
+.tabs button{flex:1;background:var(--card2);color:var(--mut);border:1px solid var(--line2);border-radius:10px;min-height:42px;font-weight:600}
+.tabs button.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.tabs button .n{display:inline-block;min-width:20px;margin-inline-start:6px;padding:0 6px;border-radius:999px;background:rgba(255,255,255,.2);font-size:12px;line-height:20px}
+.tabs button .n.bad{background:var(--er);color:#fff}
+.tr-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.tr-bar input[type=search]{flex:1 1 150px;min-width:0}
+.tr-bar select{flex:0 1 110px;width:auto;min-width:0}
+.tr-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.tr-chips button{background:var(--card2);color:var(--tx);border:1px solid var(--line2);border-radius:999px;padding:4px 12px;min-height:34px;font-size:13px;font-weight:600}
+.tr-chips button.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.tr-chips button .c{opacity:.75;margin-inline-start:7px;font-weight:500}
+.tr-chips button.bad .c{color:var(--er);opacity:1;font-weight:700}
+.tr-chips button.on.bad .c{color:#fff}
+.tr-item{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:10px;background:var(--card2);border-inline-start:4px solid var(--line2)}
+.tr-item.overdue{border-inline-start-color:var(--er);background:rgba(239,91,91,.09)}
+.tr-item.soon{border-inline-start-color:#f0a93b;background:rgba(240,169,59,.09)}
+.tr-item.closed{opacity:.72}
+.tr-top{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.tr-no{font-weight:700;font-size:14px;direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere;min-width:0}
+.tr-code{flex:none;width:28px;height:28px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;background:var(--line2);color:var(--tx)}
+.tr-code.A{background:var(--ok);color:#06231a}.tr-code.B{background:#5bb5ef;color:#06223a}.tr-code.C{background:#f0a93b;color:#3a2506}.tr-code.D{background:var(--er);color:#fff}
+.tr-item .it{margin-top:2px;font-size:14px;overflow-wrap:anywhere}
+.tr-item .pc{color:var(--mut);font-size:12.5px;overflow-wrap:anywhere}
+.tr-meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.tr-badge{font-size:12px;padding:2px 10px;border-radius:999px;background:var(--line);color:var(--tx);white-space:nowrap}
+.tr-badge.wait_him{background:rgba(98,114,245,.22)}
+.tr-badge.wait_cont{background:rgba(240,169,59,.22)}
+.tr-badge.closed{background:rgba(52,195,143,.2)}
+.tr-due{font-size:12.5px;color:var(--mut)}
+.tr-due.overdue{color:var(--er);font-weight:700}
+.tr-due.soon{color:#d48806;font-weight:700}
+body[data-theme="light"] .tr-due.soon{color:#a86400}
+.tr-act{display:flex;gap:8px;margin-top:8px}
+.tr-act button{font-size:12.5px;padding:4px 14px;min-height:34px}
+.tr-empty{text-align:center;color:var(--mut);padding:18px 6px}
+.tr-note{font-size:12.5px;color:var(--mut);margin-top:4px;overflow-wrap:anywhere}
+.tr-form .codes button{padding:8px 0}
+.tr-msg{font-size:13px;margin-top:8px;color:var(--ok)}
+.tr-msg.err{color:var(--er)}
+.tr-data .row button{font-size:13px;padding:6px 12px;min-height:36px}
+.tr-del{background:var(--er)!important;color:#fff!important;border:0!important}
+@media print{.tabs,#trackerMain{display:none!important}}

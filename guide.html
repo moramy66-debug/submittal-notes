@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دليل الاستخدام</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0e13;--card:#131822;--line:#222a38;--tx:#e8ebf1;--mut:#8b95a7;--ac:#6272f5}
+body.light{--bg:#f4f6fb;--card:#fff;--line:#d5dce6;--tx:#182030;--mut:#526075;--ac:#4f46e5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"IBM Plex Sans Arabic",system-ui,Tahoma,sans-serif;font-size:15px;line-height:1.9;text-align:right}
+main{max-width:720px;margin:0 auto;padding:14px 14px 40px}
+a.back{display:inline-block;margin-bottom:10px;color:var(--ac);font-weight:600;text-decoration:none;direction:ltr}
+h1{font-size:20px;margin:6px 0 12px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-bottom:12px}
+h2{font-size:16px;margin:0 0 6px;color:var(--ac)}
+ol,ul{margin:0;padding:0 20px 0 0}
+li{margin:3px 0;overflow-wrap:anywhere}
+p{margin:4px 0;color:var(--mut)}
+b{color:var(--tx)}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="./">&larr; App</a>
+<h1>دليل الاستخدام</h1>
+
+<section>
+<h2>الملاحظات (Remarks)</h2>
+<ol>
+<li>اضغط <b>PDF</b> واختر ملف الطلب ليتم قراءة بيانات الطلب تلقائياً، أو اكتبها بنفسك في <b>بيانات الطلب</b>.</li>
+<li>اختر <b>كود الاعتماد</b>.</li>
+<li>أضف الملاحظات من <b>Suggestions</b> أو اكتبها مباشرة في <b>الملاحظات</b>.</li>
+<li>راجع <b>التوقيع</b> (يُحفظ على الجهاز).</li>
+<li>انسخ النص أو اطبع <b>PDF</b>.</li>
+<li><b>New</b> يبدأ طلباً جديداً. <b>Light / Dark</b> يغيّر المظهر.</li>
+</ol>
+</section>
+
+<section>
+<h2>المتابعة (Tracker)</h2>
+<ol>
+<li>من <b>New submittal</b> سجّل رقم الطلب والمقاول والمشروع والبند وتاريخ الاستلام وموعد الرد.</li>
+<li>الحالة: <b>Open</b> أو <b>Closed</b>، ومعها الكود (A/B/C/D) بعد الرد.</li>
+<li>الفلاتر تعرض: <b>Waiting on me</b>، <b>Waiting on contractor</b>، <b>Overdue</b>، <b>Due soon</b>.</li>
+<li>زر <b>Save to tracker</b> في تبويب الملاحظات يحفظ الطلب الحالي مع ملاحظاته.</li>
+<li>من <b>Backup &amp; settings</b>: <b>Export CSV</b> و <b>Export JSON</b> و <b>Import JSON</b> لنسخة احتياطية.</li>
+<li>الحذف يحتاج ضغطتين (<b>Tap again to delete</b>) لتجنب الحذف بالخطأ.</li>
+</ol>
+</section>
+
+<section>
+<h2>الخطابات (Letters)</h2>
+<ol>
+<li>اختر قالباً من <b>Template</b> ثم <b>Apply</b> (الضغط الثاني يستبدل الموجود)، أو ابدأ من الصفر.</li>
+<li>املأ الترويسة: التاريخ والموقع والمشروع والمالك والاستشاري والمقاول و<b>الموضوع</b>.</li>
+<li>أضف الملاحظات المرقمة في <b>Findings</b> وبنود <b>Recommendations</b> (عنوان + نص) والطلب الختامي.</li>
+<li>الأسهم لترتيب البنود، و<b>X</b> للحذف.</li>
+<li>الشريط السفلي: <b>Bold</b> يغمّق النص المحدد، وزر العبارة يدرج "حسب معلوماتنا" (قابلة للتعديل في <b>Phrases</b>).</li>
+<li>أدخل اسم الشركة واسم المهندس وأدوات الختم واللوجو مرة واحدة في <b>Letterhead</b>، وتُحفظ على الجهاز.</li>
+<li>أي نص بين أقواس [ ] لم يُستبدل يظهر في تحذير فوق المعاينة.</li>
+<li><b>Copy</b> ينسخ الخطاب بتنسيقه، <b>Copy text</b> نص عادي، <b>PDF / Print</b> للطباعة أو الحفظ PDF (الترويسة والتذييل يتكرران في كل صفحة).</li>
+<li><b>Drafts</b> لحفظ وفتح المسودات.</li>
+</ol>
+</section>
+
+<section>
+<h2>الخصوصية</h2>
+<p>كل البيانات تُحفظ على جهازك فقط (المتصفح)، ولا يتم رفع أي ملف لأي خادم. مسح بيانات المتصفح يمسحها، فاحتفظ بنسخة احتياطية من Tracker بين فترة وأخرى.</p>
+</section>
+</main>
+<script>
+try{var s=JSON.parse(localStorage.getItem('ramzNotes.v1'));if(s&&s.theme==='light')document.body.className='light';}catch(e){}
+</script>
+</body>
+</html>

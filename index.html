@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0e13">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Ramz — ملاحظات الاعتماد</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topbar">
+  <span class="brand">
+    <svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#6b7bff"/></linearGradient></defs><circle cx="32" cy="32" r="32" fill="#10182b"/><path d="M5 41C15 23 23 23 32 41S49 59 59 41" fill="none" stroke="url(#g1)" stroke-width="6" stroke-linecap="round"/><path d="M24 47V16h12.500a9 9 0 0 1 0 18H24M36.500 34L46 47" fill="none" stroke="#fff" stroke-width="6.500" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span class="bt"><b>ملاحظات الاعتماد</b><small>Ramz</small></span>
+  </span>
+  <span class="row">
+    <button id="pdfBtn" class="sec" type="button">PDF</button>
+    <button id="themeBtn" class="sec" type="button">Light</button>
+    <button id="newBtn" class="sec" type="button">New</button>
+  </span>
+</div>
+
+<main>
+  <section id="pdfCard" class="card" hidden>
+    <h2>عرض الطلب (PDF)</h2>
+    <div class="row"><input type="file" id="pdfFile" accept="application/pdf,.pdf" class="grow"></div>
+    <div id="pdfWrap" hidden>
+      <canvas id="pdfCanvas"></canvas>
+      <div class="row pdfnav"><button id="pdfPrev" class="sec" type="button">‹</button><span id="pdfPage" class="hint"></span><button id="pdfNext" class="sec" type="button">›</button></div>
+    </div>
+    <p class="hint" id="pdfHint">للاطلاع فقط — الملف ما بيترفعش في حتة، بيفتح على جهازك.</p>
+  </section>
+
+  <section class="card">
+    <h2>بيانات الطلب</h2>
+    <div class="grid2">
+      <div><label for="fNo">رقم الطلب</label><input id="fNo" placeholder="CB_PR-MAR-MECH-N_001-R_00" dir="ltr"></div>
+      <div><label for="fRev">Rev</label><input id="fRev" placeholder="00" dir="ltr"></div>
+      <div class="span2"><label for="fItem">البند / الوصف</label><input id="fItem" placeholder="Material Submittal — مضخات التغذية"></div>
+      <div><label for="fProj">المشروع</label><input id="fProj" placeholder="اسم المشروع"></div>
+      <div><label for="fCont">المقاول</label><input id="fCont" placeholder="اسم المقاول"></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>كود الاعتماد</h2>
+    <div class="codes" id="codes"></div>
+    <label for="fCodeLabel">وصف الكود (بيظهر في الملاحظات)</label>
+    <input id="fCodeLabel">
+    <div id="reasonsWrap" hidden>
+      <label for="fReasons">الأسباب / الملاحظات المطلوب استيفاؤها (سطر لكل سبب)</label>
+      <textarea id="fReasons" rows="4" placeholder="مثال: تقديم الـ I/O Schedule الخاص بالنظام."></textarea>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>الملاحظات</h2>
+    <p class="hint">صياغتك المعتمدة جاهزة. فعّل اللي ينطبق، وعدّل أي سطر بالضغط على Edit.</p>
+    <div id="notesList"></div>
+    <details id="addWrap">
+      <summary>Add Note</summary>
+      <label for="cLabel">العنوان (اختياري)</label><input id="cLabel" placeholder="مثال: اشتراطات الاعتماد">
+      <label for="cText">النص</label><textarea id="cText" rows="2" placeholder="مثال: تركيب Air Vent لكل رايزر قبل الاختبار."></textarea>
+      <button id="addNote" type="button" style="margin-top:8px">Add</button>
+    </details>
+  </section>
+
+  <section class="card">
+    <h2>التوقيع</h2>
+    <div class="grid2">
+      <div><label for="fName">الاسم</label><input id="fName"></div>
+      <div><label for="fTitle">الوظيفة</label><input id="fTitle"></div>
+      <div class="span2"><label for="fDate">التاريخ</label><input id="fDate" type="date" dir="ltr"></div>
+    </div>
+    <label>صورة التوقيع (بتتحفظ على جهازك بس)</label>
+    <div class="row">
+      <input type="file" id="fSig" accept="image/*" class="grow">
+      <button id="sigClear" class="sec" type="button" hidden>مسح</button>
+    </div>
+    <img id="sigPrev" alt="التوقيع" hidden>
+  </section>
+
+  <section class="card final">
+    <div class="row" style="justify-content:space-between;margin-bottom:10px">
+      <h2 style="margin:0">المعاينة</h2>
+      <span class="row">
+        <button id="copyBtn" type="button">Copy</button>
+        <button id="printBtn" class="sec" type="button">PDF / Print</button>
+      </span>
+    </div>
+    <div id="paper" class="paper" dir="rtl"></div>
+    <p class="hint" id="copyMsg"></p>
+  </section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

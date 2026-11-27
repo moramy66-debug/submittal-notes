@@ -27,14 +27,16 @@
 </div>
 
 <main>
-  <section id="pdfCard" class="card" hidden>
-    <h2>عرض الطلب (PDF)</h2>
+  <section id="pdfCard" class="card">
+    <h2>PDF</h2>
     <div class="row"><input type="file" id="pdfFile" accept="application/pdf,.pdf" class="grow"></div>
     <div id="pdfWrap" hidden>
       <canvas id="pdfCanvas"></canvas>
       <div class="row pdfnav"><button id="pdfPrev" class="sec" type="button">‹</button><span id="pdfPage" class="hint"></span><button id="pdfNext" class="sec" type="button">›</button></div>
     </div>
-    <p class="hint" id="pdfHint">للاطلاع فقط — الملف ما بيترفعش في حتة، بيفتح على جهازك.</p>
+    <p class="hint" id="pdfHint">اختار ملف الطلب وهيعبّي البيانات. الملف بيتقري على جهازك وما بيترفعش في حتة.</p>
+    <div id="rdBox" class="rdbox" hidden></div>
+    <div class="row"><button id="ocrBtn" class="sec" type="button" hidden>OCR</button></div>
   </section>
 
   <section class="card">
@@ -57,6 +59,12 @@
       <label for="fReasons">الأسباب / الملاحظات المطلوب استيفاؤها (سطر لكل سبب)</label>
       <textarea id="fReasons" rows="4" placeholder="مثال: تقديم الـ I/O Schedule الخاص بالنظام."></textarea>
     </div>
+  </section>
+
+  <section id="sugCard" class="card" hidden>
+    <h2>Suggestions</h2>
+    <p class="hint">اقتراحات حسب نوع المادة في الـ PDF. صياغة مقترحة للمراجعة، مش بتتضاف لوحدها.</p>
+    <div id="sugList"></div>
   </section>
 
   <section class="card">
@@ -101,5 +109,6 @@
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
 <script src="app.js" defer></script>
+<script src="reader.js" defer></script>
 </body>
 </html>

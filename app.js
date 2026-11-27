@@ -236,16 +236,16 @@
 
   /* ---------- PDF viewer ---------- */
   var pdfDoc = null, pdfPageNo = 1;
-  $('pdfBtn').addEventListener('click', function () { $('pdfCard').hidden = !$('pdfCard').hidden; });
+  $('pdfBtn').addEventListener('click', function () { $('pdfCard').scrollIntoView({ behavior: 'smooth' }); });
   $('pdfFile').addEventListener('change', function () {
     var f = this.files && this.files[0]; if (!f) return;
-    if (!window.pdfjsLib) { $('pdfHint').textContent = 'مكتبة الـ PDF محملتش (شيك النت) — الملاحظات شغالة عادي.'; return; }
+    if (!window.pdfjsLib) { return; }
     window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
     var rd = new FileReader();
     rd.onload = function () {
       window.pdfjsLib.getDocument({ data: rd.result }).promise.then(function (d) {
         pdfDoc = d; pdfPageNo = 1; $('pdfWrap').hidden = false; drawPage();
-      }).catch(function () { $('pdfHint').textContent = 'الملف ده مش قادر يتفتح.'; });
+      }).catch(function () { });
     };
     rd.readAsArrayBuffer(f);
   });

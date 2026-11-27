@@ -1,6 +1,6 @@
 /* Ramz Notes — offline shell, v1 */
-var CACHE = 'ramz-notes-v1';
-var SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
+var CACHE = 'ramz-notes-v2';
+var SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'reader.js', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(SHELL); }).then(function () { return self.skipWaiting(); }));
@@ -12,15 +12,11 @@ self.addEventListener('activate', function (e) {
 });
 self.addEventListener('fetch', function (e) {
   if (e.request.method !== 'GET') return;
+  var same = e.request.url.indexOf(location.origin) === 0;
   e.respondWith(
-    caches.match(e.request).then(function (hit) {
-      return hit || fetch(e.request).then(function (res) {
-        if (res.ok && (e.request.url.indexOf(location.origin) === 0 || e.request.url.indexOf('fonts.g') > -1 || e.request.url.indexOf('cdnjs.cloudflare.com') > -1)) {
-          var copy = res.clone();
-          caches.open(CACHE).then(function (c) { c.put(e.request, copy); });
-        }
-        return res;
-      }).catch(function () { return hit; });
-    })
+    (same ? fetch(e.request) : caches.match(e.request).then(function (h) { return h || fetch(e.request); })).then(function (res) {
+      if (res && res.ok) { var copy = res.clone(); caches.open(CACHE).then(function (c) { c.put(e.request, copy); }); }
+      return res;
+    }).catch(function () { return caches.match(e.request); })
   );
 });

@@ -1,5 +1,5 @@
 /* Ramz Notes — offline shell, v1 */
-var CACHE = 'ramz-notes-v6';
+var CACHE = 'ramz-notes-v7';
 var SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'reader.js', 'tracker.js', 'tracker.css', 'guide.html', 'tracker-import.js', 'letters.js', 'letters.css', 'letter-templates.js', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', function (e) {

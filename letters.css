@@ -54,3 +54,6 @@ table.lp td{padding:0;vertical-align:top}
   .lp thead{display:table-header-group}.lp tfoot{display:table-footer-group}
   .lp .fi,.lp .rh,.lp .rb{break-inside:avoid}
 }
+
+/* template picker: long names must not widen the row */
+#lettersMain .l-card .row>select{min-width:0;max-width:100%;width:100%!important;flex:1 1 100%!important}

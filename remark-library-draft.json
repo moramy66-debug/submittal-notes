@@ -1,0 +1,1371 @@
+{
+ "status": "DRAFT - NOT WIRED INTO THE APP",
+ "source": "external model output pasted 2026-11-28 (Part 6 of 6, section 5.1 text; the JSON half was cut off at the paste limit so rebuilt from the full text half)",
+ "warning": "Not reviewed. Refs are from the model memory and unverified, text_ar not checked against the user submittal-review procedure. Do not use for remarks until reviewed.",
+ "categories": [
+  {
+   "n": 1,
+   "category_en": "Pumps (Fire, Booster, Circulation)",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Mandatory statutory fire life-safety listing",
+     "text_ar": "يُرجى تقديم شهادات الاعتماد السارية (UL Listed / FM Approved) لمجموعة مضخة الحريق ولوحة التحكم والمحرك كمجموعة متكاملة.",
+     "ref_unverified": "SBC 801 / NFPA 20"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Pump head/flow fails design duty",
+     "text_ar": "تُظهر منحنيات الأداء المقدمة عدم مطابقة نقطة التشغيل التصميمية (التدفق والضغط)؛ يُرجى إعادة الاختيار.",
+     "ref_unverified": "Project Spec & Equipment Schedule"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Verify motor nameplate before MIR",
+     "text_ar": "يُرجى التحقق من توافق كفاءة المحرك (IE3 أو حسب المواصفة) وجهد التشغيل 400V/60Hz.",
+     "ref_unverified": "SBC 401 / Spec"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Cavitation risk at high ambient/water temps",
+     "text_ar": "يُرجى إرفاق حسابات صافي ضغط السحب الموجب (NPSHa vs NPSHr) لتفادي ظاهرة التكهف.",
+     "ref_unverified": "Hydraulic Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Jockey pump sizing mismatch",
+     "text_ar": "معدل تشغيل مضخة الجوكي (Jockey Pump) وقدرتها لا يتوافقان مع متطلبات تعويض التسرب؛ يُرجى المراجعة.",
+     "ref_unverified": "NFPA 20"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Vibration isolation required in shop drawings",
+     "text_ar": "يُرجى تقديم تفاصيل قواعد الخرسانة وموانع الاهتزاز والوصلات المرنة عند السحب والطرد.",
+     "ref_unverified": "Mechanical Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Wrong metallurgy risks premature corrosion",
+     "text_ar": "مواد التصنيع (Impeller / Casing) المقدمة تختلف عن الوارد بالمواصفات لنوعية المياه؛ يُرجى التعديل.",
+     "ref_unverified": "Project Spec"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "B",
+     "why_en": "Maintainability coordination",
+     "text_ar": "يُوصى بمراجعة خلوصات الصيانة ومسار إخراج المحرك قبل صب القواعد بغرفة المضخات.",
+     "ref_unverified": "ASHRAE / Project Drawings"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "category_en": "Chillers",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Riyadh high ambient derating must be AHRI-verified",
+     "text_ar": "يُرجى تقديم شهادة الأداء المعتمدة (AHRI Certified) عند ظروف الرياض التصميمية (درجة حرارة محيطة قصوى).",
+     "ref_unverified": "AHRI 550/590 / SBC 601"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Energy efficiency non-compliance",
+     "text_ar": "معامل الأداء (COP / EER / IPLV) المقدم أقل من الحد الأدنى المطلوب بالمواصفات وكود الطاقة.",
+     "ref_unverified": "SBC 601 / SASO"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Electrical feeder coordination",
+     "text_ar": "يُرجى توضيح تيار البدء (LRA) وتيار التشغيل الأقصى (RLA/MCA/MOP) لمطابقتها مع القواطع والكابلات.",
+     "ref_unverified": "SBC 401 / Electrical Schedule"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Acoustic compliance unverified",
+     "text_ar": "يُرجى إرفاق بيانات مستوى الضجيج (dBA) والتأكد من استيفائها لحدود الموقع والارتدادات.",
+     "ref_unverified": "Acoustic Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Prohibited or non-specified refrigerant",
+     "text_ar": "نوع وسيط التبريد (Refrigerant) المقدم غير متوافق مع متطلبات المواصفات البيئية للمشروع.",
+     "ref_unverified": "Project Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Condenser coil protection required",
+     "text_ar": "يُرجى تأكيد وجود حماية تآكل زعانف المكثف (Anti-corrosion Coating) لمقاومة الأتربة والبيئة.",
+     "ref_unverified": "HVAC Spec"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "B",
+     "why_en": "BMS interface verification",
+     "text_ar": "يُرجى تقديم نقاط التكامل مع نظام إدارة المباني (BMS) وبروتوكول الاتصال BACnet/IP.",
+     "ref_unverified": "BMS Spec"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "B",
+     "why_en": "Prevents high-head-pressure trips in summer",
+     "text_ar": "يُوصى بالتحقق من خلوصات سحب الهواء وتفريغ الهواء الساخن في السطح لمنع إعادة تدويره.",
+     "ref_unverified": "Manufacturer Clearance Guide"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "category_en": "AHUs and FCUs",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Cannot verify coil capacity and fan ESP",
+     "text_ar": "يُرجى تقديم جداول الاختيار الحاسوبية (Selection Sheets) موضحةً السعة الكلية والمحسوسة والضغط الاستاتيكي الخارجي (ESP).",
+     "ref_unverified": "HVAC Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "IAQ and thermal/condensation non-compliance",
+     "text_ar": "درجة ترشيح الفلاتر (MERV Rating) وسماكة عزل الهيكل المقدمة تقل عن متطلبات المواصفات.",
+     "ref_unverified": "ASHRAE 62.1 / Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Prevents site piping clashes",
+     "text_ar": "يُرجى مطابقة اتجاه التوصيلات (Handing: Left/Right) ومساحة سحب الكويل مع المخططات التنفيذية.",
+     "ref_unverified": "Shop Drawings"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Casing leakage class must be proven",
+     "text_ar": "معامل تسرب الهواء للهيكل (Casing Leakage Class) غير مرفق بتقرير اختبار معتمد.",
+     "ref_unverified": "EN 1886 / AMCA"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Essential safety and condensate drainage items",
+     "text_ar": "يُرجى التأكد من تزويد وحدات المعالجة بمفاتيح فصل محلية، مصائد تكثيف (P-Traps) بالعمق الصحيح، ومفاتيح تدفق.",
+     "ref_unverified": "HVAC Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Fan drive mismatch",
+     "text_ar": "كفاءة محركات المراوح (EC Motors / VFD) لا تطابق متطلبات التحكم المتغير المحددة بالمشروع.",
+     "ref_unverified": "Project Spec"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "B",
+     "why_en": "Acoustic attenuation check",
+     "text_ar": "يُرجى إرفاق بيانات الصوت المولّد في المجاري (In-duct Sound Power) للتحقق من الحاجة لكواتم صوت.",
+     "ref_unverified": "Acoustic Spec"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "B",
+     "why_en": "Long-term corrosion durability",
+     "text_ar": "يُوصى بتوحيد مقاسات أحواض الصرف (Drain Pans) من الستانلس ستيل لمنع الصدأ وتسهيل الصيانة.",
+     "ref_unverified": "Best Practice"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "category_en": "Ducts and Dampers",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "SMACNA/DW144 structural gauge verification",
+     "text_ar": "يُرجى تقديم جدول سماكات الصاج (Gauge) ومعدن التصنيع (Galvanized / Stainless) ومعدل طلاء الزنك (Z275 أو حسب المواصفة).",
+     "ref_unverified": "SMACNA / Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Life-safety fire/smoke rating mandatory",
+     "text_ar": "خوانق الحريق والدخان (Fire / Smoke Dampers) غير مرفقة بشهادة UL 555 / UL 555S سارية.",
+     "ref_unverified": "SBC 801 / UL 555"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Maintenance & Civil Defense inspection requirement",
+     "text_ar": "يُرجى التحقق من وجود أبواب كشف (Access Doors) قبل وبعد كل خانق حريق وملف تسخين.",
+     "ref_unverified": "SBC 801 / Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Air leakage class risk",
+     "text_ar": "نوع مانع التسرب (Duct Sealant) ومواد التثبيت المقدمة لا تتوافق مع فئة الضغط والتسرب المطلوبة.",
+     "ref_unverified": "SMACNA"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "B",
+     "why_en": "Structural support verification",
+     "text_ar": "يُرجى تقديم تفاصيل التعليق والدعامات (Hangers & Supports) والمسافات البينية لمجاري الهواء الكبيرة.",
+     "ref_unverified": "SMACNA"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Architectural ceiling coordination",
+     "text_ar": "يُرجى مطابقة ألوان وأبعاد مخارج الهواء (Grilles/Diffusers) مع المخططات المعمارية للأسقف.",
+     "ref_unverified": "Arch Reflected Ceiling Plan"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Fail-safe damper position required",
+     "text_ar": "محركات خوانق الهواء (Actuators) المقدمة لا تحتوي على خاصية الارتداد النابضي (Spring Return) حيث يلزم.",
+     "ref_unverified": "BMS / Fire Spec"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "B",
+     "why_en": "Quality assurance before insulation",
+     "text_ar": "يُوصى بإجراء اختبار تسرب الضوء/الضغط قبل تغطية مجاري الهواء بالعزل الحراري.",
+     "ref_unverified": "ITP / Spec"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "category_en": "Pipes and Valves",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Pressure rating and code compliance required",
+     "text_ar": "يُرجى تقديم شهادات المطابقة (SASO / ASTM / BS EN / UL-FM حسب النظام) وجدول فئات الضغط (PN / Class).",
+     "ref_unverified": "Project Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Severe burst/leakage hazard",
+     "text_ar": "فئة الضغط للمحابس المقدمة (PN16) أقل من ضغط الاختبار والتشغيل المطلوب بالنظام (PN25).",
+     "ref_unverified": "Piping Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Jointing method compliance",
+     "text_ar": "يُرجى التحقق من توافق نوع الوصلات (Flanged / Grooved / Welded / Threaded) مع الأقطار المحددة.",
+     "ref_unverified": "Piping Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Valve trim mismatch",
+     "text_ar": "مادة جسم المحبس والأجزاء الداخلية (Trim) لا تطابق المواصفات المقاومة للتآكل.",
+     "ref_unverified": "Project Spec"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Required for hydronic TAB",
+     "text_ar": "يُرجى إرفاق بيانات موازنة التدفق لمحابس الموازنة (PICV / Balancing Valves) ومجالات القياس.",
+     "ref_unverified": "HVAC Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Airlock and flushing provision",
+     "text_ar": "يُرجى التأكد من تزويد نقاط الانخفاض بتصريف والنقاط العليا بفتحات تنفيس هواء أوتوماتيكية.",
+     "ref_unverified": "Mechanical Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Fire piping statutory requirement",
+     "text_ar": "تتطلب مواسير مكافحة الحريق شهادات UL/FM وتخضع لضغط اختبار لا يقل عن المقرر في SBC 801.",
+     "ref_unverified": "SBC 801 / NFPA 13"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "A",
+     "why_en": "Physical sample verification",
+     "text_ar": "يُوصى بطلب عينات فعلية من المحابس والقطع الخاصة قبل التوريد الكمي للموقع.",
+     "ref_unverified": "Contract QA/QC"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "category_en": "Thermal and Acoustic Insulation",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Fire/smoke spread rating mandatory in plenums/buildings",
+     "text_ar": "يُرجى تقديم شهادات تصنيف انتشار اللهب والدخان (ASTM E84: 25/50) للمادة العازلة واللاصق معاً.",
+     "ref_unverified": "SBC 801 / ASTM E84"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Condensation and energy loss risk",
+     "text_ar": "السماكة والكثافة ومعامل التوصيل الحراري (k-value) المقدمة تقل عن الحدود المنصوص عليها في المواصفات.",
+     "ref_unverified": "SBC 601 / Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "UV and mechanical protection in Riyadh climate",
+     "text_ar": "يُرجى التحقق من توفير التغليف المعدني (Aluminum Cladding) للمسارات الخارجية المعرضة للشمس.",
+     "ref_unverified": "HVAC Spec"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "B",
+     "why_en": "Prevents crushing and condensation at hangers",
+     "text_ar": "يُرجى إرفاق تفاصيل حشوات العزل عالية الكثافة عند دعامات المواسير (High-Density Pipe Inserts) لمنع الجسور الحرارية.",
+     "ref_unverified": "HVAC Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Vapor barrier integrity essential",
+     "text_ar": "تغليف مجاري الهواء بحاجز بخار (Vapor Barrier) غير مكتمل المواصفات لمناطق الرطوبة أو التبريد.",
+     "ref_unverified": "ASHRAE / Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Acoustic attenuation compliance",
+     "text_ar": "يُرجى مطابقة سماكة البطانة الصوتية (Acoustic Liner) ومعامل امتصاص الصوت (NRC) مع جداول المواصفات.",
+     "ref_unverified": "Acoustic Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Adhesive failure causes insulation detachment",
+     "text_ar": "المواد اللاصقة والشريط اللاصق غير متوافقين كيميائياً مع نوع العزل المقدم.",
+     "ref_unverified": "Manufacturer Spec"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "A",
+     "why_en": "Site storage best practice",
+     "text_ar": "يُوصى بتخزين لفات العزل في مستودع مغطى بعيداً عن الرطوبة وأشعة الشمس المباشرة قبل التركيب.",
+     "ref_unverified": "QA/QC"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "category_en": "Cables and Cable Trays",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Required to verify ampacity and voltage drop",
+     "text_ar": "يُرجى تقديم شهادات الاختبار النوعي (Type Test) وجداول السعة الأمبيرية والمقاومة (R, X) من المصنّع.",
+     "ref_unverified": "IEC 60502 / SBC 401"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Critical fire/thermal specification mismatch",
+     "text_ar": "نوع عزل الكابل المقدم (PVC) لا يطابق المواصفة التي تشترط XLPE / LSZH / مقاوم للحريق.",
+     "ref_unverified": "SBC 401 / SBC 801"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Prevents overheating and allows future expansion",
+     "text_ar": "يُرجى التحقق من كفاية سعة حوامل الكابلات بنسبة امتلاء لا تتجاوز 40% مع مسافة احتياطية.",
+     "ref_unverified": "NEMA VE 1 / IEC 61537"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Corrosion and deflection risk",
+     "text_ar": "سمك صاج حوامل الكابلات ومستوى الجلفنة (HDG للخارجي / Pre-galv للداخلي) أقل من المطلوب.",
+     "ref_unverified": "Electrical Spec"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Mandatory circuit integrity for life safety",
+     "text_ar": "يُرجى إرفاق شهادات مقاومة الحريق (BS 6387 CWZ / IEC 60331) لكابلات مضخات الحريق وأنظمة الطوارئ.",
+     "ref_unverified": "SBC 801"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Equipotential bonding compliance",
+     "text_ar": "يُرجى التأكد من استمرارية التأريض لحوامل الكابلات وتوفير وصلات الربط (Bonding Jumpers) عند الفواصل.",
+     "ref_unverified": "SBC 401"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "B",
+     "why_en": "EMI separation and thermal expansion",
+     "text_ar": "يُرجى تقديم تفاصيل فواصل التمدد الحراري والحواجز الفاصلة بين الجهد المنخفض والتيار الخفيف.",
+     "ref_unverified": "Electrical Spec"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "B",
+     "why_en": "Reduces inductive heating and derating",
+     "text_ar": "يُوصى بترتيب الكابلات أحادية القطب في تشكيلة ثلاثية (Trefoil) مع مراعاة التباعد الحراري.",
+     "ref_unverified": "IEC 60364-5-52"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "category_en": "Switchgear and LV Panels",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Type-tested compliance mandatory for LV assemblies",
+     "text_ar": "يُرجى تقديم شهادات الاختبار الكاملة (Type Tested Assembly وفق IEC 61439-1/2) من مختبر مستقل.",
+     "ref_unverified": "IEC 61439-1/2 / SBC 401"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Severe arc-flash / fault rupture hazard",
+     "text_ar": "سعة القطع (Icu / Ics / Icw) للقواطع وقضبان التوزيع أقل من تيار القصر التصميمي بالمشروع.",
+     "ref_unverified": "Short-Circuit Study / SBC 401"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Thermal stability in Riyadh climate",
+     "text_ar": "يُرجى التحقق من معامل التخفيض الحراري للوحات (Derating) عند درجة حرارة الغرفة والموقع الفعلية.",
+     "ref_unverified": "IEC 61439"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Internal separation/safety mismatch",
+     "text_ar": "شكل الفصل الداخلي (Form 3b / Form 4b) ودرجة الحماية (IP) المقدمان لا يطابقان المواصفات.",
+     "ref_unverified": "Electrical Spec"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Coordination & protection verification",
+     "text_ar": "يُرجى إرفاق الرسومات التنفيذية للوحة (GA & Wiring Diagrams) وجدول القواطع ومخطط الانتقائية (Discrimination).",
+     "ref_unverified": "Electrical Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Shock protection compliance",
+     "text_ar": "يُرجى التأكد من وجود قواطع الحماية من التسرب الأرضي (RCD 30mA) للدوائر الرطبة والمآخذ وفق الكود.",
+     "ref_unverified": "SBC 401"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Busbar rating / harmonic neutral capacity",
+     "text_ar": "حجم قضبان النحاس المقدم أو نسبة النيوترال/الأرضي (100% N, 50% PE) لا يطابق المطلوب.",
+     "ref_unverified": "Electrical Spec"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "B",
+     "why_en": "Prevents joint hotspots before delivery",
+     "text_ar": "يُوصى بإجراء فحص الكاميرا الحرارية واختبار حقن التيار الأولي/الثانوي ضمن اختبار المصنع (FAT).",
+     "ref_unverified": "ITP / FAT"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "category_en": "Transformers",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Utility standard compliance",
+     "text_ar": "يُرجى تقديم موافقة الشركة السعودية للكهرباء أو مطابقة المحول لمواصفات SEC DPS 2023 حيث ينطبق.",
+     "ref_unverified": "SEC DPS 2023"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Changes fault level and phase angle",
+     "text_ar": "نسبة الممانعة (Z%) ومجموعة التوصيل (Dyn11) أو نسبة التحويل لا تطابق المخططات التعاقدية.",
+     "ref_unverified": "Single Line Diagram"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Loss capitalization & energy compliance",
+     "text_ar": "يُرجى التحقق من مستوى الضجيج والفواقد (No-load & Load Losses) ومطابقتها لكود كفاءة الطاقة.",
+     "ref_unverified": "IEC 60076 / SASO"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Thermal and dielectric verification",
+     "text_ar": "يُرجى إرفاق تقارير الاختبارات الروتينية والنوعية (FAT/Type Tests) بما فيها اختبار الارتفاع الحراري.",
+     "ref_unverified": "IEC 60076"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Fire & thermal class requirement",
+     "text_ar": "درجة العزل الحراري للمحول الجاف (Class F / H) أو نوع سائل التبريد لا يطابق مواصفات الغرفة.",
+     "ref_unverified": "SBC 801 / Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Mandatory transformer protection devices",
+     "text_ar": "يُرجى التأكد من تزويد المحول بأجهزة الحماية (Buchholz، مؤشر حرارة الزيت/الملفات، وصمام التنفيس).",
+     "ref_unverified": "IEC 60076 / Spec"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Fire and environmental containment",
+     "text_ar": "يُرجى تقديم تفاصيل حوض احتواء الزيت (Oil Containment Pit) في حال استخدام محولات زيتية.",
+     "ref_unverified": "SBC 801"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "B",
+     "why_en": "Rigging and access coordination",
+     "text_ar": "يُوصى بالتحقق من أبعاد ممرات النقل وفتحة إدخال المحول إلى الغرفة قبل التصنيع.",
+     "ref_unverified": "Shop Drawings"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "category_en": "Generators",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "High ambient causes severe generator derating",
+     "text_ar": "يُرجى تقديم حسابات التخفيض البيئي (Derating) عند درجة حرارة 50°C [needs verification] وارتفاع موقع المشروع بالرياض.",
+     "ref_unverified": "ISO 8528-1"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Risk of voltage dip trip during fire pump start",
+     "text_ar": "تصنيف القدرة المقدم (Standby vs Prime) أو هبوط الجهد عند بدء أكبر محرك يتجاوز الحدود المسموحة.",
+     "ref_unverified": "ISO 8528 / NFPA 110"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Life-safety emergency transfer time",
+     "text_ar": "يُرجى التحقق من زمن الإقلاع والتحميل (10 ثوانٍ لأنظمة السلامة حسب SBC 801 / NFPA 110 [needs verification]).",
+     "ref_unverified": "SBC 801 / NFPA 110"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Insufficient autonomy hours",
+     "text_ar": "سعة خزان الوقود اليومي (Day Tank) والخزان الرئيسي لا تكفي ساعات التشغيل المطلوبة بالمواصفات.",
+     "ref_unverified": "Project Spec / NFPA 110"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Cooling airflow & acoustic compliance",
+     "text_ar": "يُرجى إرفاق بيانات كاتم الصوت ومستوى الضجيج (dBA @ 7m) وحسابات تهوية غرفة المولد.",
+     "ref_unverified": "HVAC / Acoustic Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Control and monitoring integration",
+     "text_ar": "يُرجى التأكد من توافق وحدة التحكم بالمولد مع لوحة التحويل الأوتوماتيكي (ATS) ونظام BMS.",
+     "ref_unverified": "Electrical & BMS Spec"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "B",
+     "why_en": "Grounding and fault protection",
+     "text_ar": "يُرجى تقديم تفاصيل تأريض نقطة التعادل للمولد وحماية التسرب الأرضي (REF/GFI).",
+     "ref_unverified": "SBC 401"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "B",
+     "why_en": "Validates actual site thermal & transient performance",
+     "text_ar": "يُوصى بإجراء اختبار الحمل الكامل (Load Bank Test) بنسبة 100% مع اختبار الخطوة (Step Load) في الموقع.",
+     "ref_unverified": "T&C Plan"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "category_en": "UPS",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Linear Ah calculation undersizes short-runtime VRLA",
+     "text_ar": "يُرجى تقديم حسابات تحجيم البطاريات شاملةً منحنيات التفريغ السريع (C-rate / Peukert) ومعامل التقادم والحرارة.",
+     "ref_unverified": "IEEE 485 / IEC 62040"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Power quality & transfer time non-compliance",
+     "text_ar": "نوع الطوبولوجيا المقدم (Line-Interactive) يخالف المواصفات التي تشترط Online Double Conversion (VFI-SS-111).",
+     "ref_unverified": "IEC 62040-3 / Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Prevents generator hunting/instability",
+     "text_ar": "يُرجى التحقق من التشوه التوافقي للدخل (THDi <= 3-5%) وتوافق الـ UPS مع المولد الاحتياطي.",
+     "ref_unverified": "Electrical Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Insufficient battery autonomy",
+     "text_ar": "زمن التشغيل الاحتياطي (Backup Time) المحسوب أقل من المدة المطلوبة عند معامل القدرة الفعلي للحمل.",
+     "ref_unverified": "Project Spec"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Safe maintenance without load drop",
+     "text_ar": "يُرجى إرفاق تفاصيل قواطع الدخل والخرج ومسار الصيانة الجانبي (External Maintenance Bypass).",
+     "ref_unverified": "Electrical Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Battery life and hydrogen ventilation safety",
+     "text_ar": "يُرجى التأكد من أن بطاريات الـ VRLA مقاومة للهب ومناسبة لحرارة الغرفة مع توفير تهوية مناسبة.",
+     "ref_unverified": "IEEE 485 / SBC 801"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Slow recharge risks second outage",
+     "text_ar": "سعة شاحن البطاريات (Charger Current) غير كافية لإعادة الشحن خلال المدة المحددة بالمواصفات.",
+     "ref_unverified": "Project Spec"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "B",
+     "why_en": "Single-string failure resilience",
+     "text_ar": "يُوصى بتوزيع الأحمال الحرجة في بنوك البطاريات على أكثر من فرع متوازٍ (Parallel Strings) لرفع الاعتمادية.",
+     "ref_unverified": "Data Center / Tier Practice"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "category_en": "Lighting Fixtures",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Cannot verify illuminance and uniformity",
+     "text_ar": "يُرجى تقديم ملفات القياس الضوئي (IES/LDT) ودراسة الإضاءة (DIALux) مطابقةً لمناسيب ومستويات اللوكس المطلوبة.",
+     "ref_unverified": "CIBSE / SBC 601"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Visual comfort and energy code failure",
+     "text_ar": "الكفاءة الضوئية (lm/W) أو معامل تجسيد الألوان (CRI) أو معامل الوهج (UGR) أقل من متطلبات المواصفات.",
+     "ref_unverified": "SBC 601 / Project Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Environmental durability",
+     "text_ar": "يُرجى التحقق من درجة الحماية (IP65/IP66 للخارجي والمواقف) ومقاومة الصدمات (IK Rating).",
+     "ref_unverified": "Lighting Schedule"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Life-safety emergency egress requirement",
+     "text_ar": "وحدات إنارة الطوارئ غير مزودة ببطارية مدمجة تكفي 3 ساعات [needs verification] أو شهادة مطابقة.",
+     "ref_unverified": "SBC 801 / BS 5266"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "B",
+     "why_en": "Driver reliability & power quality",
+     "text_ar": "يُرجى إرفاق بيانات مشغل الليد (LED Driver) شاملةً معامل القدرة (>0.9) والحماية من الارتفاع المفاجئ للجهد (SPD).",
+     "ref_unverified": "Electrical Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Architectural coordination",
+     "text_ar": "يُرجى مطابقة أبعاد الفتحات واللون (CCT: 3000K/4000K) مع المخططات المعمارية وتصميم الديكور.",
+     "ref_unverified": "ID / Arch Drawings"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Premature lumen depreciation in heat",
+     "text_ar": "عمر التشغيل المقدر (L70/L80) المقدم أقل من 50,000 ساعة عند درجة حرارة 45-50°C.",
+     "ref_unverified": "Project Spec"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "A",
+     "why_en": "Confirms glare, beam angle, and finish",
+     "text_ar": "يُوصى بتقديم عينة مضاءة (Mock-up) للمراجعة البصرية قبل اعتماد الكميات الكبيرة.",
+     "ref_unverified": "QA/QC"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "category_en": "Fire Alarm",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Mandatory statutory approval",
+     "text_ar": "يُرجى تقديم اعتماد الدفاع المدني والمكتب الاستشاري المختص، بالإضافة إلى شهادات UL / FM لجميع المكونات.",
+     "ref_unverified": "SBC 801 / NFPA 72"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Fundamental system architecture mismatch",
+     "text_ar": "النظام المقدم غير معنون (Conventional) بينما تشترط المواصفات نظاماً معنوناً بالكامل (Addressable).",
+     "ref_unverified": "Fire Alarm Spec"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Ensures notification appliances operate during outage",
+     "text_ar": "يُرجى تقديم حسابات البطاريات (24 ساعة مراقبة + 5/15 دقيقة إنذار) وحسابات هبوط الجهد لدوائر التنبيه (NAC).",
+     "ref_unverified": "NFPA 72 / SBC 801"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Fault survivability on SLC loops",
+     "text_ar": "يُرجى التحقق من توفير عوازل الدائرة القصيرة (Short-Circuit Isolators) كل عدد محدد من النقاط وفي كل طابق.",
+     "ref_unverified": "NFPA 72 / Spec"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Interlock logic must be approved",
+     "text_ar": "مصوفة الأسباب والنتائج (Cause & Effect Matrix) غير مرفقة لربط النظام بالمصاعد والتكييف والأبواب.",
+     "ref_unverified": "SBC 801 / NFPA 72"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Audibility/visibility compliance",
+     "text_ar": "مستوى شدة الصوت (dBA) والضوء (Candela) لأجهزة الإنذار لا يغطي متطلبات الضوضاء المحيطة.",
+     "ref_unverified": "NFPA 72"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Wiring survivability",
+     "text_ar": "يُرجى التأكد من استخدام كابلات مقاومة للحريق ومطابقة لألوان التمييز المحددة بالمواصفات.",
+     "ref_unverified": "SBC 801"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "B",
+     "why_en": "100% point-by-point commissioning",
+     "text_ar": "يُوصى بإجراء اختبار الدخان والحرارة الفعلي لكل كاشف وتسجيل العناوين مع لوحة التحكم قبل الاستلام.",
+     "ref_unverified": "T&C Plan"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "category_en": "Sprinklers",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Hydraulic adequacy and Civil Defense sign-off",
+     "text_ar": "يُرجى تقديم الحسابات الهيدروليكية المعتمدة (Hydraulic Calculations) ومخططات الدفاع المدني المعتمدة.",
+     "ref_unverified": "SBC 801 / NFPA 13"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Incorrect thermal response or discharge density",
+     "text_ar": "درجة حرارة استجابة الرأس المرش (Temperature Rating) أو معامل التدفق (K-factor) لا تطابق تصنيف الخطورة.",
+     "ref_unverified": "NFPA 13"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Listed components required",
+     "text_ar": "يُرجى التحقق من وجود شهادات UL/FM لجميع الرؤوس، صمامات الإنذار، ومفاتيح التدفق والرقابة (Tamper Switches).",
+     "ref_unverified": "SBC 801"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Coverage gap / obstruction hazard",
+     "text_ar": "تباعد الرؤوس المرشة (Spacing) والمسافة من الحوائط والعوارض يتجاوزان الحدود المسموحة بالكود.",
+     "ref_unverified": "NFPA 13"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "B",
+     "why_en": "Structural restraint check",
+     "text_ar": "يُرجى إرفاق تفاصيل التعليق المقاوم للزلازل (Seismic Bracing) حيثما ينطبق بالمواصفات.",
+     "ref_unverified": "NFPA 13 / SBC 301"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Functional flow-switch testing",
+     "text_ar": "يُرجى التأكد من تركيب وصلة الاختبار والصرف (Inspector's Test & Drain) في أبعد نقطة لكل منطقة.",
+     "ref_unverified": "NFPA 13"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Deflector orientation error",
+     "text_ar": "نوع الرأس المقدم (Upright vs Pendent vs Sidewall) لا يتناسب مع وجود سقف مستعار أو مكشوف.",
+     "ref_unverified": "NFPA 13"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "B",
+     "why_en": "Closeout code requirement",
+     "text_ar": "يُوصى بتوفير صندوق رؤوس احتياطية (Spare Sprinkler Cabinet) مع مفتاح الربط الخاص حسب الكود.",
+     "ref_unverified": "NFPA 13"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "category_en": "BMS",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Cannot verify capacity or point count",
+     "text_ar": "يُرجى تقديم جدول النقاط الكامل (IO Points List) ومخطط الهيكل الشبكي (Architecture Topology).",
+     "ref_unverified": "BMS Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Open-protocol interoperability mandatory",
+     "text_ar": "بروتوكول الاتصال المقدم مغلق المصدر ولا يدعم BACnet/IP أو Modbus كما هو مشروط بالعقد.",
+     "ref_unverified": "BMS Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Future expansion spare capacity",
+     "text_ar": "يُرجى التحقق من توفير سعة احتياطية لا تقل عن 20% في المداخل والمخارج لكل لوحة DDC.",
+     "ref_unverified": "Project Spec"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Control logic must be reviewed",
+     "text_ar": "يُرجى إرفاق تسلسل التشغيل والتحكم (Sequence of Operation) لكل نظام ميكانيكي وكهربائي.",
+     "ref_unverified": "HVAC / BMS Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Sensor drift impairs control loops",
+     "text_ar": "دقة الحساسات المقدمة (Temperature / Pressure / Flow) أقل من الحدود المحددة بالمواصفات.",
+     "ref_unverified": "BMS Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Prevents data loss and EMI noise",
+     "text_ar": "يُرجى التأكد من ربط لوحات التحكم بتغذية UPS واستخدام كابلات محمية (Shielded) لمسارات الاتصال.",
+     "ref_unverified": "BMS Spec"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "B",
+     "why_en": "Operator UI approval",
+     "text_ar": "واجهات المستخدم الرسومية (Graphics) غير مرفقة بعينة توضح العرض باللغتين أو التنسيق المطلوب.",
+     "ref_unverified": "BMS Spec"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "B",
+     "why_en": "Eliminates mapping/scaling errors",
+     "text_ar": "يُوصى بإجراء اختبار نقطة بنقطة (Point-to-Point Verification) من الحساس حتى شاشة المشغل الرئيسية.",
+     "ref_unverified": "T&C Plan"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "category_en": "Earthing and Lightning Protection",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Lightning protection level must be justified",
+     "text_ar": "يُرجى تقديم دراسة تقييم المخاطر (Risk Assessment وفق IEC 62305-2) ومستوى الحماية (LPL).",
+     "ref_unverified": "IEC 62305-2 / SBC 401"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Thermal/mechanical fault withstand failure",
+     "text_ar": "مقاطع موصلات التأريض أو الحماية من الصواعق أقل من الحد الأدنى المسموح به بالكود والمواصفات.",
+     "ref_unverified": "IEC 60364-5-54 / IEC 62305"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Requires site fall-of-potential test",
+     "text_ar": "يُرجى التحقق من تحقيق مقاومة تأريض أقل من القيمة المحددة بالعقد (مثل 1 أو 5 أوم حسب النظام [needs verification]).",
+     "ref_unverified": "SBC 401 / Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Buried joints require exothermic/approved clamps",
+     "text_ar": "استخدام وصلات ميكانيكية بدلاً من اللحام الحراري الطارد (Exothermic Welding) في الوصلات المدفونة مخالف للمواصفة.",
+     "ref_unverified": "Electrical Spec"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "B",
+     "why_en": "Allows periodic resistance testing",
+     "text_ar": "يُرجى إرفاق تفاصيل وصلات الاختبار (Test Clamps) وأحواض الفحص الأرضية (Earth Pits) ومواقعها.",
+     "ref_unverified": "IEC 62305-3"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Prevents dangerous touch/step voltages",
+     "text_ar": "يُرجى التأكد من شمول الربط متساوي الجهد (Equipotential Bonding) لجميع المواسير المعدنية وهياكل الأسطح.",
+     "ref_unverified": "SBC 401"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Conventional IEC 62305 LPS required unless specified",
+     "text_ar": "مانعات الصواعق المبددة للشحنات (ESE) غير معتمدة بديلاً عن نظام قفص فاراداي إلا بنص صريح في العقد.",
+     "ref_unverified": "IEC 62305"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "B",
+     "why_en": "Avoids rework in dry Riyadh soil",
+     "text_ar": "يُوصى بقياس مقاومة التربة قبل توريد أقطاب التأريض لتحديد الحاجة للتحسين الكيميائي أو أقطاب إضافية.",
+     "ref_unverified": "IEEE 80 / Best Practice"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "category_en": "Firefighting Cabinets and Hydrants",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Mandatory component listing",
+     "text_ar": "يُرجى تقديم شهادات الاعتماد (UL Listed / FM Approved) لصمامات الهبوط، الخراطيم، والفوهات.",
+     "ref_unverified": "SBC 801 / NFPA 14"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Standpipe class mismatch",
+     "text_ar": "مقاس الخرطوم أو طوله (30 م) أو قطر الصمام (1.5\" / 2.5\") لا يطابق فئة النظام المحددة بالمخططات.",
+     "ref_unverified": "NFPA 14 / SBC 801"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Prevents excessive nozzle reaction force",
+     "text_ar": "يُرجى التحقق من تزويد المخارج عالية الضغط بصمامات تخفيض الضغط (PRV) عند تجاوز الحد المسموح.",
+     "ref_unverified": "NFPA 14"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Enclosure durability and aesthetics",
+     "text_ar": "سماكة صاج الصندوق ونوع الطلاء أو الستانلس ستيل لا تطابق المواصفة المعمارية ومواصفة الحريق.",
+     "ref_unverified": "Project Spec"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "B",
+     "why_en": "Egress clearance check",
+     "text_ar": "يُرجى إرفاق تفاصيل التركيب (Recessed vs Surface) والتحقق من عدم إعاقة مسارات الهروب عند فتح الباب.",
+     "ref_unverified": "SBC 801"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Local Civil Defense hose thread compatibility",
+     "text_ar": "يُرجى التأكد من مطابقة وصلات الدفاع المدني (Siamese Connection / Hydrant Threads) لمواصفات الدفاع المدني المحلي.",
+     "ref_unverified": "Civil Defense / SBC 801"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Vehicle impact and UV protection",
+     "text_ar": "صناديق الحريق الخارجية غير محمية من أشعة الشمس أو تفتقر إلى خرسانة الحماية (Bollards) لحنفيات الحريق.",
+     "ref_unverified": "NFPA 24 / Site Plan"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "B",
+     "why_en": "Operational clarity",
+     "text_ar": "يُوصى بترقيم الصناديق والحنفيات ووضع ملصقات إرشادية واضحة باللغتين العربية والإنجليزية.",
+     "ref_unverified": "SBC 801"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "category_en": "Plumbing Fixtures",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Mandatory Saudi water conservation labeling",
+     "text_ar": "يُرجى تقديم شهادات كفاءة ترشيد المياه (SASO Water Efficiency Label) ومعدلات التدفق (LPM / LPF).",
+     "ref_unverified": "SASO / SBC 701"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Water efficiency non-compliance",
+     "text_ar": "معدل استهلاك المياه المقدم يتجاوز الحد الأقصى المسموح به في متطلبات ترشيد المياه والعقد.",
+     "ref_unverified": "SBC 701 / Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Power and IP coordination",
+     "text_ar": "يُرجى التحقق من توافق خلاطات اللمس/الحساسات مع التغذية الكهربائية أو البطاريات ومقاومة الرطوبة.",
+     "ref_unverified": "Plumbing & Elec Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Universal accessibility code violation",
+     "text_ar": "تجهيزات ذوي الاحتياجات الخاصة (Accessible Fixtures) لا تستوفي أبعاد وارتفاعات الكود.",
+     "ref_unverified": "SBC 201 / ADA"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "B",
+     "why_en": "Prevents tile/wall rework",
+     "text_ar": "يُرجى إرفاق مخططات التأسيس (Rough-in Drawings) موضحةً مناسيب التغذية والصرف لكل قطعة.",
+     "ref_unverified": "Shop Drawings"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Isolation and odor seal",
+     "text_ar": "يُرجى التأكد من وجود محابس زاوية (Angle Valves) ومصائد روائح (P-Traps) مطابقة للمواصفة مع كل قطعة.",
+     "ref_unverified": "SBC 701"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Pressure vessel safety hazard",
+     "text_ar": "سخانات المياه غير مزودة بصمام أمان الضغط والحرارة (T&P Relief Valve) ومانع التدفق العكسي.",
+     "ref_unverified": "SBC 701"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "A",
+     "why_en": "Architectural finish sign-off",
+     "text_ar": "يُوصى بتقديم لوحة عينات فعلية (Sample Board) للاعتماد المعماري للون والتشطيب قبل التوريد.",
+     "ref_unverified": "ID / Arch Spec"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "category_en": "Busway / Busbar Trunking",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Type-tested busway verification",
+     "text_ar": "يُرجى تقديم شهادات الاختبار النوعي الكاملة وفق IEC 61439-6 شاملةً اختبار القصر ومقاومة الحريق.",
+     "ref_unverified": "IEC 61439-6"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Water ingress hazard in vertical risers",
+     "text_ar": "درجة الحماية (IP) المقدمة لا تكفي لمقاومة تسرب المياه في المناور الرأسية (IP55/IP66 حسب المواصفة).",
+     "ref_unverified": "Electrical Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Prevents vertical smoke/fire spread",
+     "text_ar": "يُرجى التحقق من توفير حواجز الحريق الداخلية (Internal Fire Barriers) عند اختراق كل بلاطة طابق.",
+     "ref_unverified": "SBC 801 / IEC 61439-6"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Thermal/fault rating failure",
+     "text_ar": "سعة القصر اللحظي (Icw) أو سعة التوصيل المستمر بعد التخفيض الحراري تقل عن المطلوب.",
+     "ref_unverified": "Single Line Diagram"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Custom-fabricated lengths require site survey",
+     "text_ar": "يُرجى إرفاق مخطط المسار التفصيلي (Routing & Shop Drawing) بعد الرفع المساحي الفعلي بالموقع.",
+     "ref_unverified": "Shop Drawings"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Thermal expansion stress relief",
+     "text_ar": "يُرجى التأكد من وجود وصلات التمدد الحراري (Expansion Units) ومثبتات الزلازل والانزلاق.",
+     "ref_unverified": "Manufacturer Guide"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Operator arc-flash safety",
+     "text_ar": "صناديق التفريع (Tap-off Boxes) المقدمة تفتقر إلى قفل أمان ميكانيكي يمنع الفتح تحت الحمل.",
+     "ref_unverified": "IEC 61439-6"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "B",
+     "why_en": "Ensures joint integrity during erection",
+     "text_ar": "يُوصى بإجراء اختبار العزل (Megger) لكل وصلة قبل وبعد الشد بمفتاح العزم المعاير.",
+     "ref_unverified": "ITP"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "category_en": "ATS and Synchronization Panels",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Prevents paralleling utility and generator out-of-phase",
+     "text_ar": "يُرجى تقديم مخطط التحكم والتشابك الكهربائي والميكانيكي (Mechanical & Electrical Interlock).",
+     "ref_unverified": "IEC 60947-6-1 / Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Neutral switching & ground-fault integrity",
+     "text_ar": "عدد الأقطاب المقدم (3-Pole) لا يطابق متطلبات تأريض النظام التي تستوجب (4-Pole) أو العكس.",
+     "ref_unverified": "SBC 401 / SLD"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Motor residual voltage / IT load protection",
+     "text_ar": "يُرجى التحقق من زمن التحويل ونوع الانتقال (Open / Closed / Delayed Transition) وفق حساسية الأحمال.",
+     "ref_unverified": "Electrical Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Switch failure under fault",
+     "text_ar": "تصنيف التحمل الحراري والقصري (WCR) لا يغطي تيار القصر المتاح.",
+     "ref_unverified": "UL 1008 / IEC 60947-6-1"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Prevents generator overload during transfer",
+     "text_ar": "يُرجى إرفاق سيناريو فصل الأحمال غير الحرجة (Load Shedding) وإعادة التزامن في لوحات التزامن.",
+     "ref_unverified": "Electrical Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Zero-downtime maintenance",
+     "text_ar": "يُرجى التأكد من وجود قفل الصيانة اليدوي (Bypass-Isolation) للوحات الحرجة إن كانت مشمولة بالمواصفة.",
+     "ref_unverified": "NFPA 110 / Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "BMS status monitoring requirement",
+     "text_ar": "وحدة التحكم لا توفر تلامسات جافة (Dry Contacts) أو منفذ اتصال لربطها بنظام BMS.",
+     "ref_unverified": "BMS Spec"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "B",
+     "why_en": "End-to-end operational validation",
+     "text_ar": "يُوصى بمحاكاة انقطاع التيار الكهربائي الفعلي (Blackout Test) أثناء التشغيل التجريبي للتحقق من التسلسل.",
+     "ref_unverified": "T&C Plan"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "category_en": "VRF Systems",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Piping length/elevation derating is critical",
+     "text_ar": "يُرجى تقديم ملف التصميم الكامل من برنامج المصنّع موضحاً أطوال المواسير والارتفاعات ومعاملات التخفيض.",
+     "ref_unverified": "Manufacturer Selection Software"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Asphyxiation / refrigerant concentration safety",
+     "text_ar": "تركيز وسيط التبريد المحتمل عند التسرب في الغرف الصغيرة يتجاوز الحد المسموح بالسلامة (RCL).",
+     "ref_unverified": "ASHRAE 15 / EN 378"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "T3 tropical/high-ambient capacity check",
+     "text_ar": "يُرجى التحقق من سعة الوحدات الخارجية عند درجة حرارة الرياض القصوى (50°C [needs verification]) وليس عند T1.",
+     "ref_unverified": "SBC 601 / Spec"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Oil return and refrigerant distribution failure",
+     "text_ar": "توزيع المشعبات (Refnet Joints) المقدمة لا يلتزم باشتراطات التركيب الأفقي/الرأسي للمصنّع.",
+     "ref_unverified": "Manufacturer Manual"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "B",
+     "why_en": "Centralized scheduling & BMS monitoring",
+     "text_ar": "يُرجى إرفاق جدول التكامل مع نظام إدارة المباني (Central Controller + BACnet Gateway).",
+     "ref_unverified": "BMS Spec"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Fire alarm shutdown interlock",
+     "text_ar": "يُرجى التأكد من ربط النظام بإشارة إنذار الحريق لإيقاف الوحدات حسب متطلبات السلامة.",
+     "ref_unverified": "SBC 801"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "High-pressure refrigerant pipe burst risk",
+     "text_ar": "سماكة مواسير النحاس المقدمة أقل من المطلوب لتحمل ضغط وسيط التبريد R410A / R32.",
+     "ref_unverified": "ASTM B280 / Spec"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "B",
+     "why_en": "Prevents copper oxide scale clogging EEVs",
+     "text_ar": "يُوصى بإجراء اللحام تحت غاز النيتروجين الخامل (Nitrogen Purging) واختبار الضغط لمدة 24 ساعة.",
+     "ref_unverified": "ITP / Best Practice"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "category_en": "Clean Agent / FM-200 Suppression",
+   "remarks": [
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Flow rate, nozzle pressure, and 10s discharge verification",
+     "text_ar": "يُرجى تقديم الحسابات الهيدروليكية المعتمدة عبر برنامج المصنّع المعتمد (UL/FM) وموافقة الدفاع المدني.",
+     "ref_unverified": "NFPA 2001 / SBC 801"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Occupant toxicity/safety hazard",
+     "text_ar": "تركيز الإطفاء التصميمي يتجاوز مستوى السلامة المسموح للمناطق المأهولة (NOAEL / LOAEL) دون تبرير.",
+     "ref_unverified": "NFPA 2001"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Retention time mandatory for extinguishment",
+     "text_ar": "يُرجى التحقق من إجراء اختبار إحكام الغرفة (Room Integrity / Door Fan Test) لضمان بقاء الغاز 10 دقائق.",
+     "ref_unverified": "NFPA 2001"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "D",
+     "why_en": "Prevents false discharge",
+     "text_ar": "لوحة الإطلاق والتحكم المقدمة تفتقر إلى الإطلاق المزدوج (Cross-Zoned Detection) ومفتاح الإيقاف/التشغيل اليدوي.",
+     "ref_unverified": "NFPA 2001 / NFPA 72"
+    },
+    {
+     "type": "missing document",
+     "code_hint": "C",
+     "why_en": "Prevents structural wall/ceiling blowout during discharge",
+     "text_ar": "يُرجى إرفاق تفاصيل فتحات تخفيف الضغط الزائد (Pressure Relief Dampers) في جدران الغرفة.",
+     "ref_unverified": "NFPA 2001"
+    },
+    {
+     "type": "check item",
+     "code_hint": "B",
+     "why_en": "Stops oxygen supply and agent loss",
+     "text_ar": "يُرجى التأكد من ربط إشارة الإطلاق بإغلاق خوانق التكييف وفصل التغذية الكهربائية للمعدات غير الحرجة.",
+     "ref_unverified": "SBC 801"
+    },
+    {
+     "type": "non-compliance",
+     "code_hint": "C",
+     "why_en": "Protected void spaces missed",
+     "text_ar": "نوع الفوهات ومواقعها لا يغطي المساحة تحت الأرضية المرتفعة (Raised Floor) أو فوق السقف المستعار.",
+     "ref_unverified": "NFPA 2001"
+    },
+    {
+     "type": "advisory",
+     "code_hint": "B",
+     "why_en": "Safe evacuation warning",
+     "text_ar": "يُوصى بتوفير لافتات تحذيرية وأجهزة إنذار سمعية/ضوئية قبل الإطلاق (Pre-discharge) داخل وخارج الغرفة.",
+     "ref_unverified": "NFPA 2001"
+    }
+   ]
+  }
+ ]
+}

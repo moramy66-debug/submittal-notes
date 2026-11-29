@@ -33,7 +33,7 @@
       theme: 'dark',
       code: 'B',
       codeLabels: Object.assign({}, CODES),
-      fields: { no: '', rev: '', item: '', proj: '', cont: '', name: 'محمد رامي', title: 'مهندس الكتروميكانيك', date: todayISO() },
+      fields: { no: '', rev: '', item: '', proj: '', cont: '', name: 'محمد رامي', title: 'مهندس كهرباء', date: todayISO() },
       reasons: '',
       notes: STD_NOTES.map(function (n) { return { id: n.id, label: n.label, text: n.text, on: n.codes.indexOf('B') >= 0, custom: false }; }),
       sig: null
